@@ -1,12 +1,12 @@
 {
-    "version": "0.58.0",
+    "version": "0.59.0",
     "description": "Picture viewer and small editor with GIF frames and a chat for Claude",
     "homepage": "https://github.com/mormitech/mormiview",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mormitech/mormiview/releases/download/v0.58.0/mormiview-0.58.0-windows-x64.zip",
-            "hash": "18a166fcbb1d510fe0b028726bb2529ae3af2d445a345117c86f14ab86acec5e"
+            "url": "https://github.com/mormitech/mormiview/releases/download/v0.59.0/mormiview-0.59.0-windows-x64.zip",
+            "hash": "19295cb381f06dcded66e9bbf65b4a79fc2939a18b471138b27f099279caf1a0"
         }
     },
     "bin": "mormiview.exe",
