@@ -1,12 +1,12 @@
 {
-    "version": "0.8.2",
+    "version": "0.9.0",
     "description": "Scan pages of documents from network scanners (eSCL / AirScan) into one PDF",
     "homepage": "https://github.com/mormitech/mormiprint",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mormitech/mormiprint/releases/download/v0.8.2/mormiprint-0.8.2-windows-x64.zip",
-            "hash": "7edff227b10b4d24901da2fe445b1ebebf9b156e2863c2593442f27e6ef40e7f"
+            "url": "https://github.com/mormitech/mormiprint/releases/download/v0.9.0/mormiprint-0.9.0-windows-x64.zip",
+            "hash": "c2807f36d0cebc820e33641bc431ad62997f06f451aefec095cbe9a22096acbb"
         }
     },
     "bin": "mormiprint.exe",
