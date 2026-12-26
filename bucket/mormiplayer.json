@@ -1,12 +1,12 @@
 {
-    "version": "0.9.4",
+    "version": "0.13.0",
     "description": "MPC-HC style video player on libmpv: the same menus and shortcuts, plays nearly everything",
     "homepage": "https://github.com/mormitech/mormiPlayer",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mormitech/mormiPlayer/releases/download/v0.9.4/mormiPlayer-windows-x64.zip",
-            "hash": "556d2e65c53dd828ed01c1c284d6d348c1106321a779190ae9b07ee21c7b1300",
+            "url": "https://github.com/mormitech/mormiPlayer/releases/download/v0.13.0/mormiPlayer-windows-x64.zip",
+            "hash": "1c5e4225ebea81bfdf229c0cfd525d2ce7af633f7ab6a20980698b6ceb9b2948",
             "extract_dir": "mormiPlayer"
         }
     },
